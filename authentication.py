@@ -12,5 +12,5 @@ class Authentication:
 
     @authenticate
     def user_name_check_func(self, user_name_input, users):
-        print("Authentication is successful")
+        print("Authentication is successful:")
         return True
